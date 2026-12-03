@@ -1,0 +1,378 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Standard High School-Zzana</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                 <img src="images/Badge.jpg" alt="STAHIZA Badge"height="60px" width="40px">
+                <div class="small-info">
+                    <h2>STAHIZA</h2>
+                    <small>Standard High School-Zzana</small>
+                </div>
+            </div>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="#academics">Academics</a>
+                <a href="admissions.html">Admissions</a>
+                <a href="#facilities">Facilities</a>
+                <a href="#news">News</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        </nav>
+    </header>
+
+    <!-- HOME SECTION -->
+    <section class="home-sec" id="home">
+
+        <div class="home-bg active" id="bg1"></div>
+        <div class="home-bg" id="bg2"></div>
+
+        <div class="content">
+            <p class="welcome">WELCOME TO</p>
+            <h1>STANDARD HIGH <br>SCHOOL-ZZANA</h1>
+            <h3>Education Today, Leadership Tomorrow</h3>
+
+            <p>
+                We provide quality education, discipline,
+                knowledge and skills to prepare students
+                for a successful future.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="about.html" class="btn">Discover More</a>
+                <a href="admissions.html" class="btn btn-outline">Apply Now</a>
+            </div>
+        </div>
+
+        <div class="slide-dots">
+            <button onclick="showSlide(0)" class="dot active"></button>
+            <button onclick="showSlide(1)" class="dot"></button>
+            <button onclick="showSlide(2)" class="dot"></button>
+            <button onclick="showSlide(3)" class="dot"></button>
+        </div>
+
+    </section>
+
+    <!-- QUICK INFORMATION -->
+    <section class="quick-info">
+        <div>
+            <h2>30+</h2>
+            <p>Years of Excellence</p>
+        </div>
+
+        <div>
+            <h2>1,600+</h2>
+            <p>Students</p>
+        </div>
+
+        <div>
+            <h2>80+</h2>
+            <p>Qualified and Experienced Teachers</p>
+        </div>
+
+        <div>
+            <h2>95%</h2>
+            <p>Academic Success</p>
+        </div>
+    </section>
+
+    
+    <!-- ACADEMICS -->
+    <section class="section light-section" id="academics">
+
+        <div class="section-title">
+            <p>OUR EDUCATION PROGRAMMES</p>
+            <h2>Academic Departments</h2>
+        </div>
+
+        <div class="card-container">
+
+            <div class="info-card">
+                <div class="card-icon">🔭</div>
+                <h3>Sciences</h3>
+                <p>
+                    Biology, Chemistry, Physics and Mathematics.
+                    We encourage scientific thinking, research and discovery among all our students.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">📕</div>
+                <h3>Languages</h3>
+                <p>
+                    English, Literature, Kiswahili,French and other
+                    language studies.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">🌍</div>
+                <h3>Humanities</h3>
+                <p>
+                    History, Geography, Economics, Religious
+                    Education and other humanities subjects.
+                </p>
+            </div>
+
+            <div class="info-card">
+                <div class="card-icon">🖥️</div>
+                <h3>ICT</h3>
+                <p>
+                    Computer studies, digital literacy and
+                    practical technology skills.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- FACILITIES -->
+    <section class="section light-section" id="facilities">
+
+        <div class="section-title">
+            <p>LEARNING ENVIRONMENT</p>
+            <h2>Our School Facilities</h2>
+        </div>
+
+        <div class="facility-container">
+
+            <div class="facility">
+                <img src="images/library.jpg"
+                     alt="School library">
+                <h3>Modern Library</h3>
+                <p>A conducive environment for reading and research.</p>
+            </div>
+
+            <div class="facility">
+                <img src="images/science lab.jpg"
+                     alt="Science laboratory">
+                <h3>Science Laboratories</h3>
+                <p>Well-equipped laboratories for practical learning.</p>
+            </div>
+
+            <div class="facility">
+                <img src="images/computer lab.png"
+                     alt="Computer laboratory">
+                <h3>Computer Laboratory</h3>
+                <p>Technology facilities for digital learning.</p>
+            </div>
+
+            <div class="facility">
+                <img src="images/sportsteam.jpg"
+                     alt="Sports club">
+                <h3>Sports Facilities</h3>
+                <p>Facilities for games, sports and physical fitness.</p>
+            </div>
+
+            <div class="facility">
+                <img src="images/Science block.jpg"
+                     alt="School accommodation">
+                <h3>School Accommodation</h3>
+                <p>Comfortable accommodation for boarding students.</p>
+            </div>
+
+            <div class="facility">
+                <img src="images/infrastructure.jpg"
+                     alt="Classroom environment">
+                <h3>Modern Classrooms</h3>
+                <p>Conducive classrooms for conducive learning.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- NEWS AND EVENTS -->
+    <section class="section" id="news">
+
+        <div class="section-title">
+            <p>WHAT IS HAPPENING</p>
+            <h2>Latest News & Events</h2>
+        </div>
+
+        <div class="card-container">
+
+            <div class="info-card news-card">
+                <span class="news-label">ANNOUNCEMENT</span>
+                <h3>Admission Announcement</h3>
+                <p>
+                    Applications for the new academic year
+                    are now welcome.
+                </p>
+                <a href="admissions.html">Read More </a>
+            </div>
+
+            <div class="info-card news-card">
+                <span class="news-label">ACADEMICS</span>
+                <h3>Academic Performance</h3>
+                <p>
+                    We continue to encourage academic excellence
+                    among all our students.
+                </p>
+                <a href="#academics">Read More </a>
+            </div>
+
+            <div class="info-card news-card">
+                <span class="news-label">SPORTS</span>
+                <h3>School Co-curricular Activities</h3>
+                <p>
+                    Students participate in various sporting
+                    activities and competitions.
+                </p>
+                <a href="#facilities">Read More  </a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- GALLERY -->
+    <section class="section light-section" id="gallery">
+
+        <div class="section-title">
+            <p>MEMORIES AND MOMENTS</p>
+            <h2>Our School Gallery</h2>
+        </div>
+
+        <div class="gallery-container">
+
+            <img src="images/candidates2.jpg"
+                 alt="Students learning">
+
+            <img src="images/schoolcommunity.jpg"
+                 alt="School students">
+
+            <img src="images/buildings.jpg"
+                 alt="Classroom">
+
+            <img src="images/STAHIZA GATE.jpg"
+                 alt="school main gate">
+
+            <img src="images/schoolmama.jpg"
+                 alt="Teacher and students">
+
+            <img src="images/Choir.jpg"
+                 alt="School choir">
+                 <img src="images/OB's.jpg"
+                 alt="Science students">
+
+        </div>
+    </section>
+
+    <!-- CONTACT US -->
+    <section class="section" id="contact">
+
+        <div class="section-title">
+            <p>WE WISH TO HEAR FROM YOU</p>
+            <h2>Contact Our School</h2>
+        </div>
+
+        <div class="contact-container">
+
+            <div class="contact-details">
+
+                <h3>Get In Touch</h3>
+
+                <p>📍 Location: Wakiso, Uganda</p>
+                <p>☎️ Phone: +256 772428034</p>
+                <p>📩 Email: info@stahiza.ac.ug</p>
+                <p>⏱️ Working Hours: Monday - Saturday</p>
+
+                <h3>Get in Touch with us</h3>
+
+                <p>
+                    <a href="https://www.tiktok.com/search/user?q=STAHIZA%20-TV&t=1796113152481">Tiktok</a> |
+                    <a href="https://www.instagram.com/stahiza">Instagram</a> |
+                    <a href="https://www.youtube.com/watch?v=IfWBrw1mFVw&pp=ygUHc3RhaGl6YQ%3D%3D">YouTube</a>
+                </p>
+
+            </div>
+
+            <form class="contact-form" id="contactForm">
+
+                <input type="text" id="contactName"
+                       placeholder="Your Name" required>
+
+                <input type="email" id="contactEmail"
+                       placeholder="Your Email" required>
+
+                <input type="text" id="contactSubject"
+                       placeholder="Subject" required>
+
+                <textarea id="contactMessage"
+                          placeholder="Write your message here..."
+                          required></textarea>
+
+                <button type="submit" class="btn">Send Message</button>
+
+                <p id="contactResponse"></p>
+
+            </form>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-container">
+
+            <div>
+                <h2>Standard High School-Zzana</h2>
+                <p>A school of champions</p>
+                <p>
+                    Providing quality education and building
+                    a brighter future for the next generation.
+                </p>
+            </div>
+
+            <div>
+                <h3>Quick Links</h3>
+                <a href="#home">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="#academics">Academics</a>
+                <a href="admissions.html">Admissions</a>
+            </div>
+
+            <div>
+                <h3>Other Links</h3>
+                <a href="#facilities">Facilities</a>
+                <a href="#news">News & Events</a>
+                <a href="#gallery">Gallery</a>
+                <a href="#contact">Contact Us</a>
+            </div>
+
+            <div>
+                <h3>Contact Information</h3>
+                <p>Phone: +256 777658852</p>
+                <p>Email: info@stahiza.ac.ug</p>
+                <p>Uganda</p>
+            </div>
+
+        </div>
+
+        <div class="copyright">
+            <p>
+                &copy; 2026 Standard High School-Zzana.
+                All Rights Reserved.
+            </p>
+        </div>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>

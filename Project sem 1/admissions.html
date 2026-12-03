@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>STAHIZA Admissions</title>
+</head>
+<body>
+  <header>
+        <nav class="navbar">
+            <div class="logo">
+                 <img src="images/Badge.jpg" alt="STAHIZA Badge"height="60px" width="40px">
+                <div class="small-info">
+                    <h2>STAHIZA</h2>
+                    <small>Standard High School-Zzana</small>
+                </div>
+            </div>
+
+            <div class="nav-links" id="navLinks">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+            </div>
+
+            <button class="menu-btn" onclick="toggleMenu()">☰</button>
+        </nav>
+    </header>  
+    
+    
+    <!-- ADMISSIONS -->
+    <section class="admission-sec" id="admissions">
+
+        <div class="admission-content">
+            <p>JOIN OUR STAHIZA COMMUNITY</p>
+            <h2>Admissions Are Open!</h2>
+            <p>Our Admission's offices are open for applications from Monday to Friday
+                from 8:00 AM to 4:00 PM. We welcome students from all backgrounds and are committed to providing a nurturing and inclusive learning environment.
+            </p>
+
+            <p>
+                Give your child an opportunity to receive quality
+                education in a supportive and disciplined environment.
+            </p>
+
+            <a href="#application" class="btn">Apply For Admission</a>
+        </div>
+
+    </section>
+
+    <!-- APPLICATION FORM -->
+    <section class="section" id="application">
+
+        <div class="title-sec">
+            <p>START YOUR JOURNEY WITH US</p>
+            <h2>Admission Application</h2>
+        </div>
+
+        <form class="application-form" id="applicationForm">
+
+            <label>Student's Full Name:</label>
+            <input type="text" id="studentName"
+                   placeholder="Enter student's name" required>
+
+            <label>Parent/Guardian Name:</label>
+            <input type="text" id="guardianName"
+                   placeholder="Enter parent or guardian name" required>
+
+            <label>Parent's Telephone Number:</label>
+            <input type="tel" id="phone"
+                   placeholder="Enter telephone number" required>
+
+            <label>Email Address:</label>
+            <input type="email" id="email"
+                   placeholder="Enter email address" required>
+
+            <label>Class Applying For</label>
+            <select id="classApplying" required>
+                <option value="">Select class</option>
+                <option>Senior One</option>
+                <option>Senior Two</option>
+                <option>Senior Three</option>
+                <option>Senior Four</option>
+                <option>Senior Five</option>
+                <option>Senior Six</option>
+            </select>
+
+            <label>Previous School</label>
+            <input type="text" id="previousSchool"
+                   placeholder="Enter your previous school">
+
+            <button type="submit" class="btn">Submit Application</button>
+
+            <p id="applicationMessage"></p>
+
+        </form>
+
+    </section>
+    <footer>
+        <p>Education is the way but education without values is no way</p>
+        <p>&copy; 2024 Standard High School-Zzana. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
